@@ -50,10 +50,11 @@ export default function BillFark80({
         <div>ເບີໂທລູກຄ້າ: {customerPhone}</div>
         <div>ມື້ຝາກ: {moment(moment()).format("DD-MM-YYYY")}</div>
         <div>ມື້ໝົດກຳນົດ: {moment(expirDate).format("DD-MM-YYYY")}</div>
-        <div style={{ marginBottom: 5 }}>
-          ລະຫັດບິນ:
+        <div style={{ marginTop: 4, marginBottom: 5 }}>
+          ລະຫັດບິນ:{" "}
           <span
             style={{
+              display: "inline-block",
               backgroundColor: "#000",
               color: "#fff",
               padding: "2px 10px",

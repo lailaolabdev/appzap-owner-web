@@ -6,6 +6,17 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * html2canvas (used to render bills for printing) measures each font's baseline
+ * by placing this 1x1 probe <img> inline next to sample text. Tailwind preflight's
+ * `img { display: block }` pushes the probe onto its own line, so html2canvas
+ * draws all text too low and dark backgrounds (bill code, table headers) end up
+ * covering the line above. Keep the probe inline so printed bills match the screen.
+ */
+img[src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"] {
+  display: inline !important;
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;
