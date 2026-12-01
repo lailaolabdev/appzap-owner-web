@@ -52,17 +52,7 @@ export default function BillFark80({
         <div>ມື້ໝົດກຳນົດ: {moment(expirDate).format("DD-MM-YYYY")}</div>
         <div style={{ marginTop: 4, marginBottom: 5 }}>
           ລະຫັດບິນ:{" "}
-          <span
-            style={{
-              display: "inline-block",
-              backgroundColor: "#000",
-              color: "#fff",
-              padding: "2px 10px",
-              fontWeight: "bold",
-            }}
-          >
-            {code}
-          </span>
+          <span style={{ fontWeight: "bold" }}>{code}</span>
         </div>
         <div style={{ width: "100%" }}>
           <Table>
