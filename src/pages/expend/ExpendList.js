@@ -25,7 +25,6 @@ import {
   convertPayment,
   formatDate,
   convertExpendatureType,
-  calculateTotalPaid,
   calculateTotalSumInLAK,
 } from "../../helpers";
 /**

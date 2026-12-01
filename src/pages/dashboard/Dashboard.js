@@ -30,7 +30,6 @@ import {
   getMoneyReport,
   getPromotionReport,
   getReports,
-  getSalesInformationIgnoreCheckoutReport,
   getSalesInformationReport,
   getTotalBillActiveReport,
 } from "../../services/report";

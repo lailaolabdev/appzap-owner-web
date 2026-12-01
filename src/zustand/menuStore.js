@@ -15,7 +15,6 @@ import {
 } from "../services/menu"; // Import necessary API helpers
 import {
   addCategory,
-  deleteCategory,
   deleteCategoryData,
   getCategories,
   updateCategory,
