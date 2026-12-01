@@ -20,7 +20,6 @@ import axios from "axios";
 import Box from "../../components/Box";
 import { getLocalData } from "../../constants/api";
 import {
-  debtsRemainingAmount,
   getBillDebtDatas,
   getBilldebtReport,
 } from "../../services/debt";

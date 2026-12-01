@@ -10,7 +10,6 @@ import {
   END_POINT_SERVER_BUNSI,
   getLocalData,
   END_POINT_SEVER,
-  PERMISSIONS_COUNTER,
 } from "../../constants/api";
 import { useStore } from "../../store";
 import PaginationComponent from "../../components/PaginationComponent";

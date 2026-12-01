@@ -21,7 +21,6 @@ import ButtonManamentReservation from "../../components/button/ButtonManamentRes
 import PopUpReservationAdd from "../../components/popup/PopUpReservationAdd";
 import PopUpReservationDetail from "../../components/popup/PopUpReservationDetail";
 import { Form, FormGroup, InputGroup, Button } from "react-bootstrap";
-import { socket } from "../../services/socket";
 import { useStore } from "../../store";
 import Loading from "../../components/Loading";
 import { useTranslation } from "react-i18next";
