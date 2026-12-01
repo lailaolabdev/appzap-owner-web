@@ -18,7 +18,6 @@ import {
   faDatabase,
   faTh,
   faBuilding,
-  faBuildingColumns,
   faBox,
   faClock,
   faDesktop,
