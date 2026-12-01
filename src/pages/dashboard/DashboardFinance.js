@@ -15,7 +15,6 @@ import {
   moneyCurrency,
 } from "./../../helpers";
 import { useTranslation } from "react-i18next";
-import { stringify } from "query-string";
 import AnimationLoading from "../../constants/loading";
 import Box from "../../components/Box";
 import { getHeaders } from "../../services/auth";
