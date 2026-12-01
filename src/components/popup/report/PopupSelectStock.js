@@ -1,4 +1,4 @@
-import { React, useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { Modal, Button, InputGroup, Table, Form } from "react-bootstrap";
 import { useTranslation } from "react-i18next";
 import PopupMenuStock from "./PopupMenuStock";

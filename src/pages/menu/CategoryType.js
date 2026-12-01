@@ -1,4 +1,4 @@
-import { React, useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import { getHeaders } from "../../services/auth";
 import { Formik } from "formik";
 import Box from "../../components/Box";

@@ -1,4 +1,4 @@
-import { React, useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { Modal, Row, Button } from "react-bootstrap";
 import { getMemberAllMenu } from "../../services/member.service";
 import { getLocalData } from "../../constants/api";
